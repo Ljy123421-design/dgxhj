@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5efe5" />
+    <title>لفظ — اردو لغت</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23315848'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-size='42' fill='white'%3Eل%3C/text%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="لفظ ــ پیشانی">
+        <span class="brand-mark">ل</span>
+        <span>
+          <strong>لفظ</strong>
+          <small>اردو لغت</small>
+        </span>
+      </a>
+      <nav aria-label="مرکزی نیویگیشن">
+        <a class="active" href="#">لغت</a>
+        <a href="#about">تعارف</a>
+        <button class="icon-button" id="themeToggle" type="button" aria-label="تھیم تبدیل کریں">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.64 5.64l1.42 1.42M16.94 16.94l1.42 1.42M18.36 5.64l-1.42 1.42M7.06 16.94l-1.42 1.42"/><circle cx="12" cy="12" r="4"/></svg>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">اُردو کی خوبصورت شناخت</p>
+          <h1>لفظ تلاش کیجیے،<br><em>معنی دریافت کیجیے</em></h1>
+          <p class="subtitle">اردو، رومن اور انگریزی میں لفظ ڈھونڈیں</p>
+        </div>
+
+        <form class="search" id="searchForm" role="search">
+          <button class="search-submit" type="submit" aria-label="تلاش">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+          </button>
+          <input id="searchInput" type="search" autocomplete="off" placeholder="لفظ تلاش کریں…" aria-label="لفظ تلاش کریں" />
+          <kbd>⌘ K</kbd>
+        </form>
+      </section>
+
+      <section class="content-shell" aria-live="polite">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">آج کا منتخب لفظ</p>
+            <h2>مشہور معنوں میں</h2>
+          </div>
+          <button class="text-button" id="randomWord" type="button">نیا لفظ <span>↻</span></button>
+        </div>
+
+        <article class="word-card" id="wordCard"></article>
+
+        <div class="lower-grid">
+          <section>
+            <div class="section-heading compact">
+              <div>
+                <p class="eyebrow">بیشتر تلاش شدہ</p>
+                <h2>مقبول الفاظ</h2>
+              </div>
+            </div>
+            <div class="popular-list" id="popularList"></div>
+          </section>
+
+          <aside class="quote-card">
+            <div class="quote-mark">”</div>
+            <blockquote>زبان صرف بات نہیں کرتی،<br>وہ قوم کی روح بولتی ہے۔</blockquote>
+            <p>— نذرؔ اکبر آبادی</p>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <div class="search-overlay" id="searchOverlay" hidden>
+      <div class="search-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-head">
+          <h2 id="modalTitle">تلاش کے نتائج</h2>
+          <button id="closeSearch" type="button" aria-label="بند کریں">×</button>
+        </div>
+        <div id="searchResults"></div>
+      </div>
+    </div>
+
+    <footer id="about">
+      <a class="brand footer-brand" href="#"><span class="brand-mark">ل</span><strong>لفظ</strong></a>
+      <p>اردو زبان کے لیے ایک صاف ستھرا لغت منصوبہ</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
