@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5efe5" />
+    <meta name="description" content="乌尔都语和中文在线互译" />
+    <title>乌尔都语 ⇄ 中文翻译 — لفظ</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23315848'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-size='42' fill='white'%3Eل%3C/text%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="translate.css" />
+  </head>
+  <body class="translator-page">
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="返回乌尔都语词典">
+        <span class="brand-mark">ل</span>
+        <span>
+          <strong>لفظ</strong>
+          <small>اردو لغت</small>
+        </span>
+      </a>
+      <nav aria-label="主导航">
+        <a href="index.html">乌尔都语词典</a>
+        <a class="active" href="translate.html">中文互译</a>
+      </nav>
+    </header>
+
+    <main class="translator-main">
+      <section class="translator-intro">
+        <p class="eyebrow">乌尔都语 · 中文</p>
+        <h1>让语言连接彼此</h1>
+        <p>输入文字，即可在线互译。</p>
+      </section>
+
+      <section class="translator-card" aria-label="乌尔都语中文翻译器">
+        <div class="language-bar">
+          <span id="sourceLanguage">乌尔都语</span>
+          <button id="swapLanguages" class="swap-button" type="button" aria-label="交换语言" title="交换语言">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h13m0 0-3-3m3 3-3 3M17 17H4m0 0 3 3m-3-3 3-3"/></svg>
+          </button>
+          <span id="targetLanguage">中文（简体）</span>
+        </div>
+
+        <div class="translation-panels">
+          <div class="translation-panel source-panel">
+            <label id="sourceLabel" for="sourceText">输入乌尔都语</label>
+            <textarea id="sourceText" dir="rtl" maxlength="450" placeholder="یہاں اردو لکھیں…" autocomplete="off"></textarea>
+            <div class="panel-footer">
+              <span id="characterCount">0 / 450</span>
+              <button id="clearText" class="quiet-button" type="button">清空</button>
+            </div>
+          </div>
+          <div class="translation-panel result-panel">
+            <label id="resultLabel" for="resultText">中文翻译</label>
+            <textarea id="resultText" dir="ltr" readonly placeholder="译文会显示在这里"></textarea>
+            <div class="panel-footer">
+              <span id="translationStatus" role="status" aria-live="polite">译文将在此显示</span>
+              <div class="result-actions">
+                <button id="speakResult" class="quiet-button icon-text-button" type="button" aria-label="朗读译文" title="朗读译文">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5-1.5a7 7 0 0 1 0 9M18.7 5.3a10 10 0 0 1 0 13.4"/></svg>
+                </button>
+                <button id="copyResult" class="quiet-button icon-text-button" type="button" aria-label="复制译文" title="复制译文">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="translate-controls">
+          <p>翻译服务：MyMemory。提交的文字会发送给该服务处理。</p>
+          <button id="translateButton" class="translate-button" type="button" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h10M9 3v2m1 0c-.5 4-2.5 7-6 9m2-6c1 2 3 4 5 5m1 8 4.5-11L21 21m-7-3h7"/></svg>
+            <span>开始翻译</span>
+          </button>
+        </div>
+      </section>
+
+      <p class="translator-note">提示：免费翻译服务可能有使用额度限制；机器翻译结果仅供参考。</p>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="index.html"><span class="brand-mark">ل</span><strong>لفظ</strong></a>
+      <p>为乌尔都语与中文交流而做</p>
+    </footer>
+
+    <script src="translate.js"></script>
+  </body>
+</html>
